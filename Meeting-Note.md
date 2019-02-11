@@ -1,4 +1,27 @@
 in reverse chronological order
+## Mon 11 Feb 2019 01:05:48 PM EST
+Participants: Shantenu, Shinjae, Ai, Gyorgy, Ray
+
+Discussed on:
+
+1. Capture the requirements from the four areas
+1. Shinjae updated the last Friday's meeting to Shantenu. 
+    - changed the problem from phase diagram to x-ray defraction patterns. 
+    - need to do more investigation on data
+    - no formal requirements yet.
+    - further meeting with Kevin.
+1. Ray updated the status on the issues.
+1. How to design the library. 
+1. Gyorgy updated on the papers (atom and RL).
+    - overview on the problem.
+    - AEOLUS project and [MOCU](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6302376/) framework.
+
+Action Items for Ray:
+1. [ ] send the requirement template to Shinjae. need link from Shantenu.
+
+Actions Items for Gyorgy:
+1. [ ] presentation on the problem in two weeks.
+1. [ ] timeline on the AEOLUS project
 
 ## Mon 04 Feb 2019 01:04:18 PM EST
 Participants: Shantenu, Gyorgy, Ray
