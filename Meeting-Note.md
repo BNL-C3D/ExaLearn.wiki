@@ -1,4 +1,24 @@
 in reverse chronological order
+## Mon 25 Feb 2019 01:05:51 PM EST
+Participants: Shantenu, Ai, Gyorgy, Ray
+
+Discussed on:
+
+1. Mini-app should be without library dependency. PyCola.
+1. (Shantenu:) Hierarchy objectives. "Selection Problem"
+1. RP bug tracking.
+1. Design document.
+1. Confluence access
+1. Gyorgy presents on the drug design problem.
+
+Action Items for Ray:
+1. [ ] continue working on the cosmology simulation.
+
+Action Items for Shantenu:
+1. [ ] contact IT admin to add team members to confluence.
+
+
+
 ## Mon 11 Feb 2019 01:05:48 PM EST
 Participants: Shantenu, Shinjae, Ai, Gyorgy, Ray
 
