@@ -1,4 +1,22 @@
 in reverse chronological order
+## Mon 04 Mar 2019 12:59:30 PM EST
+Participants: Shantenu, Shinjae, Ai, Ray
+
+Discussed on:
+
+1. Ray updates on progress on Radical Pilot and Cosmology simulation code.
+    -   MUSIC up and running
+    -   Received comments from Peter
+    -   RP/Saga still have issues with stampede2
+1. Shinjae updates on the progress on control team.
+    -   waiting for forward simulation code (tao).
+    -   another git repo for control team 
+
+Action Items for Ray:
+1. [ ] push forward with PyCola
+1. [ ] design of the library
+1. [ ] control requirement document.
+
 ## Mon 25 Feb 2019 01:05:51 PM EST
 Participants: Shantenu, Ai, Gyorgy, Ray
 
