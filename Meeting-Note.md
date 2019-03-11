@@ -1,4 +1,19 @@
 in reverse chronological order
+# General Structure of Meetings:
+
+*    Updates
+*    Open Issues
+*    Software Milestones
+
+## Mon 11 Mar 2019 01:02:21 PM EDT
+Participants: Shantenu, Shinjae, Ai, Ray
+
+
+1. getting code running.
+* openmp. pycola 
+* other hpc cluster
+* singularity. 
+
 ## Mon 04 Mar 2019 12:59:30 PM EST
 Participants: Shantenu, Shinjae, Ai, Ray
 
