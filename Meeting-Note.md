@@ -1,18 +1,35 @@
-in reverse chronological order
 # General Structure of Meetings:
 
 *    Updates
 *    Open Issues
 *    Software Milestones
 
+**The meeting notes are in reverse chronological order.**
+
 ## Mon 11 Mar 2019 01:02:21 PM EDT
-Participants: Shantenu, Shinjae, Ai, Ray
+Participants: Frank, Shantenu, Shinjae, Ai, Gyorgy, Ray
 
+Discussed on:
 
-1. getting code running.
-* openmp. pycola 
-* other hpc cluster
-* singularity. 
+1. Ray updated on 
+    * the progress of cosmology simulation code. 
+    * the RP issues on stampeded2.
+1. Grant Ai access to stampede2
+
+Action Items:
+
+1. Ray:
+    1. [ ] communicate with Peter about the pycola code
+    1. [ ] fill out the requirement template for cosomology project.
+    1. [ ] try openMP (pycola) code with RadicalPilot
+        * alternatively, using other hpc cluster or singularity
+1. Gyorgy:
+    1. [ ] fill out the requirement template for drug design
+
+1. Ai:
+    1. [ ] fill out the requirement template for light source control problem.
+    1. [ ] send request to stampeded2 to Shantenu
+
 
 ## Mon 04 Mar 2019 12:59:30 PM EST
 Participants: Shantenu, Shinjae, Ai, Ray
@@ -28,7 +45,7 @@ Discussed on:
     -   another git repo for control team 
 
 Action Items for Ray:
-1. [ ] push forward with PyCola
+1. [x] push forward with PyCola
 1. [ ] design of the library
 1. [ ] control requirement document.
 
@@ -45,10 +62,10 @@ Discussed on:
 1. Gyorgy presents on the drug design problem.
 
 Action Items for Ray:
-1. [ ] continue working on the cosmology simulation.
+1. [x] continue working on the cosmology simulation.
 
 Action Items for Shantenu:
-1. [ ] contact IT admin to add team members to confluence.
+1. [x] contact IT admin to add team members to confluence.
 
 
 
@@ -70,10 +87,10 @@ Discussed on:
     - AEOLUS project and [MOCU](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6302376/) framework.
 
 Action Items for Ray:
-1. [ ] send the requirement template to Shinjae. need link from Shantenu.
+1. [x] send the requirement template to Shinjae. need link from Shantenu.
 
 Actions Items for Gyorgy:
-1. [ ] presentation on the problem in two weeks.
+1. [x] presentation on the problem in two weeks.
 1. [ ] timeline on the AEOLUS project
 
 ## Mon 04 Feb 2019 01:04:18 PM EST
@@ -115,6 +132,6 @@ Discussed on:
 Actions Item for Ray:
  
 1. [ ] create a gitrepo structure. 
-1. [ ] wiki page. meeting notes. 
+1. [x] wiki page. meeting notes. 
 1. [ ] look into radical-collaboration/hpc-workflows
-1. [ ] get access to confluence
+1. [x] get access to confluence
