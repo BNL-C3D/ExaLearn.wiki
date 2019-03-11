@@ -1,4 +1,15 @@
 in reverse chronological order
+
+## Mon 11 Mar 2019 12:59:30 PM EST
+Participants: Shantenu, Shinjae, Ai, Ray, Frank, Gyorgy, 
+
+Agenda:
+
+* Updates
+* Open Issues
+* Software Milestones
+
+
 ## Mon 04 Mar 2019 12:59:30 PM EST
 Participants: Shantenu, Shinjae, Ai, Ray
 
