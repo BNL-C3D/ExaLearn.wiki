@@ -6,6 +6,23 @@
 
 **The meeting notes are in reverse chronological order.**
 
+## Mon 18 Mar 2019 01:02:35 PM EDT
+Participants: Shantenu, Ai, Gyorgy, Ray
+
+Discussed on:
+
+1. Items in the Issue tracking
+1. Ai:
+    * Use case document for material design
+1. Ray:
+    * Use case document for cosmology
+
+Action Items:
+
+1. Ray:
+    1. [ ] compose a email to Peter to converge on the use case
+    1. [ ] try openMP (PyCola) code with RadicalPilot
+
 ## Mon 11 Mar 2019 01:02:21 PM EDT
 Participants: Frank, Shantenu, Shinjae, Ai, Gyorgy, Ray
 
@@ -20,15 +37,15 @@ Action Items:
 
 1. Ray:
     1. [ ] communicate with Peter about the pycola code
-    1. [ ] fill out the requirement template for cosomology project.
+    1. [x] fill out the requirement template for cosomology project.
     1. [ ] try openMP (pycola) code with RadicalPilot
         * alternatively, using other hpc cluster or singularity
 1. Gyorgy:
-    1. [ ] fill out the requirement template for drug design
+    1. [x] fill out the requirement template for drug design
 
 1. Ai:
-    1. [ ] fill out the requirement template for light source control problem.
-    1. [ ] send request to stampeded2 to Shantenu
+    1. [x] fill out the requirement template for light source control problem.
+    1. [x] send request to stampeded2 to Shantenu
 
 
 ## Mon 04 Mar 2019 12:59:30 PM EST
