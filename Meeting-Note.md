@@ -6,6 +6,32 @@
 
 **The meeting notes are in reverse chronological order.**
 
+## Mon 25 Mar 2019 01:04:13 PM EDT
+Participants: Shantenu, Shinjae, Ai, Gyorgy, Ray
+
+Discussed on:
+
+1. Items closed:
+    *   AI stamped
+    *   PyCola 
+1. three use cases
+1. discussed Peter's reply on cosmoGAN.
+1. Control Module, simple code, I/O for control module 
+
+Action Items:
+
+1. Ray:
+    * communicate with Peter on loss function / evaluation function
+    * get the code running?
+
+1. Gyorgy:
+    * edit the design doc 
+    * create two more workflow diagram. one for simulator one for the filter.
+
+1. Ai:
+    * come up with any estimate of computation cost.
+
+
 ## Mon 18 Mar 2019 01:02:35 PM EDT
 Participants: Shantenu, Ai, Gyorgy, Ray
 
