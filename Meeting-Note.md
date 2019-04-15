@@ -6,6 +6,21 @@
 
 **The meeting notes are in reverse chronological order.**
 
+## Mon 15 Apr 2019 01:21:10 PM EDT
+Participants: Shantenu,  Ai, Gyorgy, Ray
+
+Discussed on :
+
+1. Binding free energy (BFE)  of drug design problem (Gyorgy)
+1. 2D Experiments for EXALearn control problem is running 2D Cahn-Hilliard developed at UT-Austin (Ai)
+1. Towards the general SRS. (software requirements specification.)
+
+Action items:
+
+1. all:
+    * read all three use-case documents and come up with a general SRS.
+
+
 ## Mon 25 Mar 2019 01:04:13 PM EDT
 Participants: Shantenu, Shinjae, Ai, Gyorgy, Ray
 
